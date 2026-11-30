@@ -1,0 +1,56 @@
+Build this multi-screen app with the following navigation flow.
+
+## Prototype Navigation Spec
+
+### Screens
+1. Welcome - NEXT GEN AI — Initial Screen
+2. Child Profile Creation - NEXT GEN AI
+3. Parent Sign Up - NEXT GEN AI
+4. Settings & Privacy - NEXT GEN AI
+5. Notifications & Alerts - NEXT GEN AI
+6. Connect Child Device - NEXT GEN AI
+7. Parent Login - NEXT GEN AI
+8. AI Recommendations - NEXT GEN AI
+9. Role Selection - NEXT GEN AI
+10. Weekly & Monthly Reports - NEXT GEN AI
+
+### Navigation Flow
+- Weekly & Monthly Reports - NEXT GEN AI:
+  - Element (xpath: `//nav//a[@data-path='notifications']`) → Notifications & Alerts - NEXT GEN AI (none transition)
+  - Element (xpath: `//nav//a[@data-path='settings']`) → Settings & Privacy - NEXT GEN AI (none transition)
+- Role Selection - NEXT GEN AI:
+  - Element (xpath: `//header//button[@aria-label='Go back']`) → Parent Login - NEXT GEN AI (push_back transition)
+  - Element (xpath: `//button[@id='primary-cta-btn']`) → Weekly & Monthly Reports - NEXT GEN AI (push transition)
+  - Element (xpath: `//button[contains(., 'Need to pair a secondary child tablet?')]`) → Connect Child Device - NEXT GEN AI (push transition)
+- Child Profile Creation - NEXT GEN AI:
+  - Element (xpath: `//header//button[@aria-label='Go back']`) → Parent Sign Up - NEXT GEN AI (push_back transition)
+  - Element (xpath: `//button[@id='save-connect-btn']`) → Connect Child Device - NEXT GEN AI (push transition)
+- Parent Sign Up - NEXT GEN AI:
+  - Element (xpath: `//header//button[@aria-label='Go back']`) → Welcome - NEXT GEN AI (push_back transition)
+  - Element (xpath: `//form//button[contains(., 'Create Account')]`) → Child Profile Creation - NEXT GEN AI (push transition)
+  - Element (xpath: `//button[contains(., 'Log in here')]`) → Parent Login - NEXT GEN AI (push transition)
+- Connect Child Device - NEXT GEN AI:
+  - Element (xpath: `//header//button[@aria-label='Go back']`) → Child Profile Creation - NEXT GEN AI (push_back transition)
+  - Element (xpath: `//button[contains(., 'Complete Setup & Launch Dashboard')]`) → Role Selection - NEXT GEN AI (push transition)
+- Settings & Privacy - NEXT GEN AI:
+  - Element (xpath: `//nav//a[@data-path='reports-and-ai']`) → Weekly & Monthly Reports - NEXT GEN AI (none transition)
+  - Element (xpath: `//nav//a[@data-path='notifications']`) → Notifications & Alerts - NEXT GEN AI (none transition)
+  - Element (xpath: `//button[contains(., 'Add Another Child Profile')]`) → Child Profile Creation - NEXT GEN AI (push transition)
+  - Element (xpath: `//button[contains(., 'Sign Out of Guardian Hub')]`) → Welcome - NEXT GEN AI (push_back transition)
+- AI Recommendations - NEXT GEN AI:
+  - Element (xpath: `//nav//a[@data-path='reports-and-ai']`) → Weekly & Monthly Reports - NEXT GEN AI (none transition)
+  - Element (xpath: `//nav//a[@data-path='notifications']`) → Notifications & Alerts - NEXT GEN AI (none transition)
+  - Element (xpath: `//nav//a[@data-path='settings']`) → Settings & Privacy - NEXT GEN AI (none transition)
+- Notifications & Alerts - NEXT GEN AI:
+  - Element (xpath: `//nav//a[@data-path='reports-and-ai']`) → Weekly & Monthly Reports - NEXT GEN AI (none transition)
+  - Element (xpath: `//nav//a[@data-path='settings']`) → Settings & Privacy - NEXT GEN AI (none transition)
+  - Element (xpath: `//button[contains(., 'View Full Report')]`) → Weekly & Monthly Reports - NEXT GEN AI (push transition)
+- Welcome - NEXT GEN AI:
+  - Element (xpath: `//button[@id='btn-get-started']`) → Parent Sign Up - NEXT GEN AI (push transition)
+  - Element (xpath: `//button[@id='btn-login']`) → Parent Login - NEXT GEN AI (push transition)
+- Parent Login - NEXT GEN AI:
+  - Element (xpath: `//header//button[@aria-label='Go back']`) → Welcome - NEXT GEN AI (push_back transition)
+  - Element (xpath: `//form//button[@type='submit']`) → Role Selection - NEXT GEN AI (push transition)
+  - Element (xpath: `//button[contains(., 'Create New Account')]`) → Parent Sign Up - NEXT GEN AI (push transition)
+
+Make sure the screen are connected as defined in the navigation flow.

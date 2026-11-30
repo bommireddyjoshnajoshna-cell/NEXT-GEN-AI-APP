@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" name="viewport"/><meta content="mobile_tab" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{width:100vw;margin:0;padding:0;}body{overscroll-behavior:none;}.pb-safe{padding-bottom:env(safe-area-inset-bottom,0px);}.pt-safe{padding-top:env(safe-area-inset-top,0px);}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config = { darkMode: "class", theme: { extend: { colors: { "outline": "#737686", "surface": "#faf8ff", "on-secondary-fixed-variant": "#2f2ebe", "on-primary-container": "#eeefff", "surface-container": "#eaedff", "tertiary-fixed": "#85f8c4", "inverse-on-surface": "#eef0ff", "primary-container": "#2563eb", "tertiary": "#006243", "surface-bright": "#faf8ff", "on-surface-variant": "#434655", "surface-tint": "#0053db", "error-container": "#ffdad6", "on-secondary-fixed": "#07006c", "surface-variant": "#dae2fd", "on-secondary-container": "#fffbff", "background": "#faf8ff", "tertiary-container": "#007d57", "on-primary-fixed": "#00174b", "on-secondary": "#ffffff", "on-tertiary-fixed": "#002114", "primary-fixed-dim": "#b4c5ff", "secondary-container": "#6063ee", "secondary-fixed-dim": "#c0c1ff", "surface-dim": "#d2d9f4", "on-tertiary-fixed-variant": "#005137", "error": "#ba1a1a", "on-error-container": "#93000a", "primary": "#004ac6", "secondary-fixed": "#e1e0ff", "secondary": "#4648d4", "primary-fixed": "#dbe1ff", "on-error": "#ffffff", "surface-container-lowest": "#ffffff", "on-surface": "#131b2e", "on-primary-fixed-variant": "#003ea8", "on-tertiary": "#ffffff", "tertiary-fixed-dim": "#68dba9", "on-tertiary-container": "#bdffdc", "surface-container-highest": "#dae2fd", "outline-variant": "#c3c6d7", "surface-container-low": "#f2f3ff", "inverse-primary": "#b4c5ff", "inverse-surface": "#283044", "surface-container-high": "#e2e7ff", "on-primary": "#ffffff", "on-background": "#131b2e" }, borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" }, spacing: { "space-xl": "2rem", "space-xs": "0.25rem", "gutter": "1rem", "space-lg": "1.5rem", "space-sm": "0.5rem", "space-md": "1rem", "margin": "1.25rem" }, fontFamily: { "display-lg-mobile": ["Plus Jakarta Sans"], "body-sm": ["Plus Jakarta Sans"], "body-lg": ["Plus Jakarta Sans"], "label-md": ["Plus Jakarta Sans"], "label-lg": ["Plus Jakarta Sans"], "display-lg": ["Plus Jakarta Sans"], "headline-md": ["Plus Jakarta Sans"], "headline-lg": ["Plus Jakarta Sans"], "headline-sm": ["Plus Jakarta Sans"], "label-sm": ["Plus Jakarta Sans"], "body-md": ["Plus Jakarta Sans"] }, fontSize: { "display-lg-mobile": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.02em", "fontWeight": "800" }], "body-sm": ["12px", { "lineHeight": "16px", "fontWeight": "400" }], "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }], "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }], "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }], "display-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.03em", "fontWeight": "800" }], "headline-md": ["22px", { "lineHeight": "28px", "letterSpacing": "-0.015em", "fontWeight": "700" }], "headline-lg": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.02em", "fontWeight": "700" }], "headline-sm": ["18px", { "lineHeight": "24px", "letterSpacing": "-0.01em", "fontWeight": "600" }], "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.04em", "fontWeight": "700" }], "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }] } } } }</script><style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head><body class="bg-surface font-body-md text-on-surface flex flex-col min-h-screen"><header class="fixed top-0 inset-x-0 z-50 bg-surface/85 backdrop-blur-xl shadow-[0_1px_12px_rgba(0,0,0,0.03)] pt-safe"><div class="h-16 px-margin flex items-center justify-between gap-space-sm"><div class="flex items-center gap-space-sm min-w-0"><div class="flex items-center gap-1.5 shrink-0"><div class="w-7 h-7 rounded-xl bg-gradient-to-tr from-primary to-secondary flex items-center justify-center text-on-primary shadow-[0_4px_12px_-2px_rgba(37,99,235,0.3)]"><span class="material-symbols-outlined text-[18px]">shield_with_heart</span></div><div class="flex flex-col"><span class="font-label-sm text-label-sm uppercase tracking-wider text-secondary leading-none">NEXT GEN</span><span class="font-headline-sm text-headline-sm tracking-tight text-on-surface leading-tight">AI Parent</span></div></div><div class="h-5 w-[1px] bg-outline-variant/60 mx-1"></div><button class="flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container hover:bg-surface-container-high transition-colors min-h-[36px] max-w-[110px]" type="button"><span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span><span class="font-label-md text-label-md text-on-surface truncate">Leo</span><span class="material-symbols-outlined text-outline text-[18px]">expand_more</span></button></div><div class="flex items-center gap-1 shrink-0"><button class="w-11 h-11 flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors relative rounded-full hover:bg-surface-container-low" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-2.5 right-2.5 w-2 h-2 rounded-full bg-primary-container ring-2 ring-surface"></span></button><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="flex flex-col relative w-full px-margin pt-16 pb-24 bg-surface min-h-screen"><div class="flex flex-col w-full pb-8 space-y-5">
+<!-- Sub-Navigation Pill Tabs -->
+<div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 -mx-margin px-margin">
+<button class="shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" type="button">
+      Overview
+    </button>
+<button class="shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-primary text-on-primary shadow-sm flex items-center gap-1.5 transition-all" type="button">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+      Curated Feed
+    </button>
+<button class="shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" type="button">
+      Career &amp; Skills
+    </button>
+<button class="shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-surface-container-low text-on-surface-variant hover:bg-surface-container transition-all" type="button">
+      Financial Literacy
+    </button>
+</div>
+<!-- Hero Insight Banner -->
+<div class="relative overflow-hidden rounded-xl bg-gradient-to-br from-primary-container via-primary to-secondary p-5 text-on-primary shadow-md">
+<div class="absolute -right-6 -bottom-6 w-32 h-32 rounded-full bg-tertiary-fixed/20 blur-2xl pointer-events-none"></div>
+<div class="relative z-10 flex flex-col space-y-3">
+<div class="flex items-center justify-between gap-2">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-lowest/20 backdrop-blur-md text-tertiary-fixed font-label-sm text-label-sm uppercase tracking-wider">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-fixed animate-ping"></span>
+          AI Growth Engine
+        </span>
+<span class="font-label-sm text-label-sm text-surface-container-low bg-surface-container-highest/20 px-2.5 py-0.5 rounded-full backdrop-blur-sm">
+          Leo (Age 8)
+        </span>
+</div>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-on-primary font-bold tracking-tight">
+          Nurturing Tomorrow's Engineer
+        </h1>
+<p class="font-body-sm text-body-sm text-on-primary-container/90 mt-1">
+          Smart content adapted to Leo's fast cognitive growth and high spatial curiosity.
+        </p>
+</div>
+<div class="pt-1">
+<div class="inline-flex flex-wrap items-center gap-1.5 px-3 py-1.5 rounded-lg bg-surface-container-lowest/15 backdrop-blur-md text-surface-bright">
+<span class="material-symbols-outlined text-[15px] text-tertiary-fixed">psychology</span>
+<span class="font-label-sm text-label-sm font-semibold">Tailored Interests:</span>
+<span class="font-label-sm text-label-sm opacity-90">Science • Robotics • Creative Building</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Quick Filter & Counter Strip -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="font-headline-sm text-headline-sm text-on-surface font-semibold">5 Fresh Discoveries</span>
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+</div>
+<span class="font-label-md text-label-md text-primary font-semibold">Curated Today</span>
+</div>
+<!-- Section 1: Age-Based Educational Videos -->
+<div class="flex flex-col space-y-3">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">smart_display</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Age-Based Educational Videos</h2>
+</div>
+<span class="font-label-sm text-label-sm text-tertiary-container font-bold uppercase tracking-wider">Level 3 Scanned</span>
+</div>
+<!-- Video Card 1 -->
+<div class="group relative rounded-xl bg-surface-container-lowest p-3.5 shadow-sm hover:shadow-md transition-all flex flex-col space-y-3">
+<div class="relative w-full h-44 rounded-lg overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="Vibrant cosmic space scene captured by James Webb Space Telescope with deep blue and warm amber interstellar nebulae, sparkling distant galaxies, highly detailed astrophysics photography tailored for young kids, vivid cinematic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGR_Yc-8xYXH80iEgcRxVHdbQ7JSpulILqthLdXsnrVIJW8QNzpq7aBM5bSB1QbEigZY4TxgeSir0n2QPwmSlvYboF4bsYkcWB1ddB7lGfuRVN1qwZ9JgUnKKLery4BfsETekOa3uuW56gOnieJW_h4WXxtWr7csvlzn9Iej6A06Wj6HL0CbNBpSTtzk33qmZX5kvPNsC0EUIBkS6jwG-rExpsOr1_bVIe_otb5vw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px] text-tertiary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">Verified Safe</span>
+</div>
+<div class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-md">
+          12 mins
+        </div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-on-primary">
+<span class="font-label-md text-label-md font-bold tracking-wide">NASA Kids</span>
+<button class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex items-start justify-between gap-2">
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">
+            The Wonders of the James Webb Space Telescope
+          </h3>
+<input checked="" class="w-5 h-5 rounded accent-primary mt-0.5 cursor-pointer" type="checkbox"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Explore baby galaxies and golden hexagonal mirrors with real NASA astrophysicists broken down into interactive animations.
+        </p>
+</div>
+<div class="pt-1 flex items-center justify-between gap-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-secondary">insights</span>
+<span>Cognitive Match: 98%</span>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-primary hover:text-on-primary transition-all flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[15px]">send_to_mobile</span>
+          Whitelist &amp; Recommend
+        </button>
+</div>
+</div>
+<!-- Video Card 2 -->
+<div class="group relative rounded-xl bg-surface-container-lowest p-3.5 shadow-sm hover:shadow-md transition-all flex flex-col space-y-3">
+<div class="relative w-full h-44 rounded-lg overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="Playful hands-on physics workshop with colorful hydraulic cardboard cranes, syringes filled with colored water tubes, mechanical gears, bright studio setting for kids science learning, soft luminous daylight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBbYj5jbYYURGwOx5TKz0AxLK4juKbx4AVpjvYH-Atp9Nx2aCemGYaUsMugAygCUnkjaN6YxhzmG_EsrZ9eUYfmlN6udhmtO72AoxTftnirak20PjKpumlkU9IYiAkWEb4XycnNjTKpsQgurQI_OVQdUdGLtc1xE3IWB2zMjBALcKJQveQ6SXvXIlL8NaDHPLQvpkTfa9HD4VQ31innEhJiBuF5TMbPWc8h4zmdOJM"/>
+<div class="absolute inset-0 bg-gradient-to-t from-inverse-surface/80 via-transparent to-transparent"></div>
+<div class="absolute top-2.5 left-2.5 flex items-center gap-1.5 px-2 py-0.5 rounded-full bg-surface-container-lowest/90 backdrop-blur-md">
+<span class="material-symbols-outlined text-[14px] text-primary" style="font-variation-settings: 'FILL' 1;">handyman</span>
+<span class="font-label-sm text-label-sm text-on-surface font-bold">STEM Build</span>
+</div>
+<div class="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-inverse-surface/75 text-inverse-on-surface font-label-sm text-label-sm backdrop-blur-md">
+          8 mins
+        </div>
+<div class="absolute bottom-2.5 left-2.5 right-2.5 flex items-center justify-between text-on-primary">
+<span class="font-label-md text-label-md font-bold tracking-wide">SciShow Kids</span>
+<button class="w-8 h-8 rounded-full bg-primary text-on-primary flex items-center justify-center shadow-md" type="button">
+<span class="material-symbols-outlined text-[18px]" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+<div class="flex flex-col space-y-1">
+<div class="flex items-start justify-between gap-2">
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold leading-tight">
+            How Hydraulic Cranes Work: Hands-on Physics
+          </h3>
+<input checked="" class="w-5 h-5 rounded accent-primary mt-0.5 cursor-pointer" type="checkbox"/>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2">
+          Leo will love seeing fluid pressure in action! Uses household cardboard and plastic syringes to simulate real construction robotics.
+        </p>
+</div>
+<div class="pt-1 flex items-center justify-between gap-2">
+<div class="flex items-center gap-1.5 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">psychology</span>
+<span>Focus Score: High</span>
+</div>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-primary hover:text-on-primary transition-all flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[15px]">send_to_mobile</span>
+          Whitelist &amp; Recommend
+        </button>
+</div>
+</div>
+</div>
+<!-- Section 2: Financial Literacy for Kids -->
+<div class="flex flex-col space-y-3 pt-2">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-tertiary-container">
+<span class="material-symbols-outlined text-[18px]">savings</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Financial Literacy for Kids</h2>
+</div>
+<span class="font-label-sm text-label-sm text-secondary font-bold uppercase tracking-wider">Gamified</span>
+</div>
+<!-- Financial Literacy Card -->
+<div class="rounded-xl bg-surface-container-lowest p-4 shadow-sm flex flex-col space-y-3">
+<div class="flex items-start gap-3">
+<div class="w-14 h-14 rounded-xl bg-surface-container flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-container text-[28px]" style="font-variation-settings: 'FILL' 1;">account_balance_wallet</span>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between gap-1">
+<span class="px-2 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed font-label-sm text-label-sm font-bold">5-Min Quiz</span>
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold mt-1 leading-snug">
+            Piggy Bank to Micro-Savings: The Magic of Compounding
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-0.5">
+            Teaches saving seeds that grow into coin trees through animated story choices.
+          </p>
+</div>
+</div>
+<!-- Gamified XP Reward Strip -->
+<div class="rounded-lg bg-surface-container p-2.5 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-full bg-tertiary-container text-on-tertiary flex items-center justify-center shadow-xs">
+<span class="material-symbols-outlined text-[14px]">military_tech</span>
+</div>
+<span class="font-label-md text-label-md text-on-surface font-bold">Leo's Reward Incentive</span>
+</div>
+<span class="font-label-sm text-label-sm font-bold text-tertiary-container bg-surface-container-lowest px-2.5 py-1 rounded-full shadow-xs">
+          +25 XP on Completion
+        </span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<div class="flex items-center gap-1 text-on-surface-variant font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-[15px] text-tertiary-container">verified</span>
+<span>Age 8 Appropriate</span>
+</div>
+<button class="font-label-md text-label-md text-primary font-bold hover:underline flex items-center gap-0.5" type="button">
+          Preview Questions
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Section 3: Career Guidance & Future Sparks -->
+<div class="flex flex-col space-y-3 pt-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">rocket_launch</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Career Guidance &amp; Future Sparks</h2>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-4 shadow-sm flex flex-col space-y-3">
+<div class="flex items-start gap-3.5">
+<div class="relative w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container-low">
+<img class="w-full h-full object-cover" data-alt="Inspiring female aerospace roboticist working in a clean NASA robotics laboratory, assembling a Mars rover wheeled vehicle with futuristic neon blue accents, friendly approachable smile, documentary photographic style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDOztQqeDgDLlsBtAJSeK1OKb_KFggiqdd2wlmuxObIzwHvmYK5hWeBgbN-drevZIR2rEOdllAE5Ni_HyByd30JZ6B_z4rl39s6oAVGM3djGhNw-nXD6dkIBD7g2o91i0X5MMkepBRA9hwlyWP7_YQlslgd_3WzR11zBgT__igYsDuOXdbGIMOyDmuG3gavEueYgtKJLsrHQ3eSsYyYStRrf5jjhaN2GK_xW5-dowQ"/>
+<div class="absolute bottom-1 right-1 w-5 h-5 rounded-full bg-primary text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-[12px]">explore</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-surface-container text-primary font-label-sm text-label-sm font-bold">Future Mentor</span>
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold mt-1 leading-snug">
+            Meet a Roboticist: Building Mars Rovers
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">
+            Follow Dr. Elena as she designs robotic arms that dig for water on Mars, connecting directly to Leo's Lego habits.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-secondary font-semibold">10 Mins • Interactive Story</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-primary hover:text-on-primary transition-all" type="button">
+          Assign as Saturday Spark
+        </button>
+</div>
+</div>
+</div>
+<!-- Section 4: Motivational & Mindset Boost -->
+<div class="flex flex-col space-y-3 pt-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[18px]">psychology_alt</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Motivational &amp; Mindset Boost</h2>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-4 shadow-sm flex flex-col space-y-3">
+<div class="flex items-start gap-3.5">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Charming cartoon animation showing a resilient young animal explorer holding a glowing magic pencil facing a friendly playful math puzzle mountain, soft whimsical storybook watercolor digital illustration style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb2hZ9PvYnL_OEiVtnmTRf--R56LpCfQQvFkcUah2f0GY2BIH8meQJh0W-2lAXCrBskxSlUhOC6vKJmIIrNXbKZxtYfUUaTV8WP7CN4WI_KBE09VQ6fkTTpTi382kN9pTWN4y1YG3bmugxhvAVFLmtZkZUk_ODQT__ZNe1t0xZF4Ql3odozQqUSElOlrx1ByUDNrETlVpxlyCepU6wNuH2iCs0PLPOZvJA3m2zbHI"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm font-bold">Growth Mindset</span>
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold mt-1 leading-snug">
+            The Power of Yet: Overcoming Difficult Math
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">
+            Teaches children that not understanding something simply means "I don't know it YET." Builds frustration tolerance.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-tertiary-container font-semibold">6 Mins Cartoon</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-primary hover:text-on-primary transition-all" type="button">
+          Queue for Bedtime
+        </button>
+</div>
+</div>
+</div>
+<!-- Section 5: Communication & Social Skills -->
+<div class="flex flex-col space-y-3 pt-2">
+<div class="flex items-center gap-2">
+<div class="w-7 h-7 rounded-lg bg-surface-container flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface">Communication &amp; Social Skills</h2>
+</div>
+<div class="rounded-xl bg-surface-container-lowest p-4 shadow-sm flex flex-col space-y-3">
+<div class="flex items-start gap-3.5">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container flex items-center justify-center">
+<img class="w-full h-full object-cover" data-alt="Playful 3D isometric avatar characters in a colorful video game lobby smiling and high-fiving each other with speech bubbles showing positive hearts and emoji shields, clean modern game UI design aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4t6AThkM1I-nE9xFIAKP7cK-uGl9oEMfHIHqUP3hcb0UHtYy4SW7GG380kA-E16b-KCuwB5hdjPHtxncBY5ehUdh2jFz-G9s_jz0419nmT9URC7Lz2yWsP8l61a5Ojq9aidfd_vkyD69l4XJhQ-67mwPzEqx4TxN4kGnuzbiVQrpwdJsfv8chqSzDLXtBSDUl-rezUDU4_HZWR2TdoqpcfQlqp0jm6DZnHbSgi0I"/>
+</div>
+<div class="flex flex-col flex-1 min-w-0">
+<div class="flex items-center justify-between">
+<span class="px-2 py-0.5 rounded-full bg-error-container text-on-error-container font-label-sm text-label-sm font-bold">Anti-Bullying</span>
+<input checked="" class="w-5 h-5 rounded accent-primary cursor-pointer" type="checkbox"/>
+</div>
+<h3 class="font-label-lg text-label-lg text-on-surface font-bold mt-1 leading-snug">
+            Digital Kindness: How to Speak in Gaming Chats
+          </h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant line-clamp-2 mt-0.5">
+            Practical empathy guide helping young gamers express disagreement without insults or frustration during multiplayer games.
+          </p>
+</div>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-label-sm text-label-sm text-on-surface-variant font-semibold">Simulated Scenarios</span>
+<button class="px-3 py-1.5 rounded-full bg-surface-container text-primary font-label-md text-label-md font-semibold hover:bg-primary hover:text-on-primary transition-all" type="button">
+          Review Safe Script
+        </button>
+</div>
+</div>
+</div>
+<!-- Parent Primary Sticky/Docked Action CTA -->
+<div class="pt-3">
+<button class="w-full py-4 px-5 rounded-xl bg-primary text-on-primary shadow-lg hover:bg-primary-fixed-variant active:scale-[0.99] transition-all flex items-center justify-center gap-2 group" id="add-quest-btn" type="button">
+<span class="material-symbols-outlined text-[22px] group-hover:rotate-12 transition-transform">checklist_rtl</span>
+<span class="font-label-lg text-label-lg font-bold">Add Selected to Leo's Daily Quest</span>
+<span class="w-6 h-6 rounded-full bg-on-primary text-primary font-label-sm text-label-sm flex items-center justify-center font-bold">5</span>
+</button>
+<p class="text-center font-body-sm text-body-sm text-on-surface-variant mt-2">
+      Synced with Leo's NextGen Child Companion Tablet
+    </p>
+</div>
+</div>
+<script>
+  (function() {
+    const btn = document.getElementById('add-quest-btn');
+    if (btn) {
+      btn.addEventListener('click', function() {
+        const originalContent = btn.innerHTML;
+        btn.classList.remove('bg-primary');
+        btn.classList.add('bg-tertiary-container');
+        btn.innerHTML = `
+          <span class="material-symbols-outlined text-[22px]">check_circle</span>
+          <span class="font-label-lg text-label-lg font-bold">5 Items Queued to Leo's Quest!</span>
+        `;
+        setTimeout(() => {
+          btn.classList.add('bg-primary');
+          btn.classList.remove('bg-tertiary-container');
+          btn.innerHTML = originalContent;
+        }, 2400);
+      });
+    }
+  })();
+</script></main><nav class="fixed bottom-0 inset-x-0 z-50 pb-safe bg-surface/90 backdrop-blur-xl shadow-[0_-2px_16px_rgba(0,0,0,0.04)]" data-active-classes="text-primary font-label-md"><div class="flex items-center justify-around h-16 px-space-xs"><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[48px] text-on-surface-variant transition-colors" data-path="parent-hub" href="#"><span class="material-symbols-outlined text-[22px]">dashboard</span><span class="font-label-sm text-label-sm leading-none">Parent Hub</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[48px] text-on-surface-variant transition-colors" data-path="rules-and-apps" href="#"><span class="material-symbols-outlined text-[22px]">apps_outage</span><span class="font-label-sm text-label-sm leading-none">Rules &amp; Apps</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[48px] text-on-surface-variant transition-colors" data-path="reports-and-ai" href="#"><span class="material-symbols-outlined text-[22px]">auto_awesome</span><span class="font-label-sm text-label-sm leading-none">Reports &amp; AI</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[48px] text-on-surface-variant transition-colors" data-path="notifications" href="#"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="font-label-sm text-label-sm leading-none">Alerts</span></a><a class="flex flex-col items-center justify-center gap-1 min-w-[56px] min-h-[48px] text-on-surface-variant transition-colors" data-path="settings" href="#"><span class="material-symbols-outlined text-[22px]">settings</span><span class="font-label-sm text-label-sm leading-none">Settings</span></a></div></nav></body></html>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Next Gen AI</string>
+    <string name="brand_header_title">NEXT GEN AI</string>
+    <string name="brand_header_subtitle">Digital Guardian</string>
+    <string name="brand_ai_parent">AI Parent</string>
+    <string name="welcome_headline">A Safer Digital Future Starts Here.</string>
+    <string name="welcome_subcopy">Empowering children with self-discipline and healthy digital habits while giving parents complete peace of mind.</string>
+    <string name="get_started">Get Started</string>
+    <string name="already_have_account">I already have an account • Login</string>
+    <string name="ai_firebase_notice">Sample AI Preview • Connect Firebase AI Logic for live Gemini curation</string>
+</resources>
